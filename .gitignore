@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+reports/
+emissions.csv
+# Raw HMDA files are large - keep them out of git (see data/README.md)
+data/*.csv
+data/*.zip
+.DS_Store
+.streamlit/secrets.toml

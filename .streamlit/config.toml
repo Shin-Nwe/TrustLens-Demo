@@ -1,0 +1,27 @@
+[theme]
+base = "light"
+primaryColor = "#40281F"
+backgroundColor = "#FCFAF6"
+secondaryBackgroundColor = "#F6F0E5"
+textColor = "#40281F"
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap, sans-serif"
+headingFontWeights = [800, 700, 650, 600, 600, 600]
+baseRadius = "0.75rem"
+buttonRadius = "0.65rem"
+borderColor = "#DCCCB4"
+showWidgetBorder = true
+dataframeHeaderBackgroundColor = "#F6F0E5"
+chartCategoricalColors = ["#0072B2", "#E69F00", "#009E73", "#CC79A7", "#56B4E9", "#D55E00", "#F0E442", "#000000"]
+
+[theme.sidebar]
+backgroundColor = "#FCFAF6"
+secondaryBackgroundColor = "#F6F0E5"
+textColor = "#342119"
+borderColor = "#E7DCCA"
+primaryColor = "#40281F"
+
+[server]
+maxUploadSize = 1000   # MB - state-level HMDA files can be large
+
+[browser]
+gatherUsageStats = false

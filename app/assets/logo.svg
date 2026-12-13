@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="48" viewBox="0 0 220 48" role="img" aria-label="TrustLens">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#40281F"/><stop offset="1" stop-color="#40281F"/>
+    </linearGradient>
+  </defs>
+  <circle cx="20" cy="20" r="13" fill="none" stroke="#A9874D" stroke-width="4"/>
+  <path d="M14 20.5l4.2 4.2L26.5 16" fill="none" stroke="#40281F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M29.5 29.5L37 37" stroke="#A9874D" stroke-width="5" stroke-linecap="round"/>
+  <text x="48" y="29" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#40281F">Trust<tspan fill="#40281F">Lens</tspan></text>
+</svg>
